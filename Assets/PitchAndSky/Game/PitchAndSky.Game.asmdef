@@ -1,0 +1,10 @@
+{
+    "name": "PitchAndSky.Game",
+    "rootNamespace": "PitchAndSky.Game",
+    "references": ["PitchAndSky.Core"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true,
+    "noEngineReferences": false
+}
